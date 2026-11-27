@@ -1,0 +1,147 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-dom",
+    "version": "1.2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-css",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-ext",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-xml",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "xml-dtd",
+          "version": {
+            "requires": "4.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-dom-1.2.6.jar",
+          "url": "echosvg-dom-1.2.6.jar",
+          "size": 200942,
+          "sha512": "ca0d3915b982970945bb4825ec9462fdb6fd0c9e16b77d5a9b5560db35a6d6534e07ab752a55e724f6e28b1bd2026fb8b2c09196491bf7b880cd6bfe84b71323",
+          "sha256": "478e0d5fab1d80e77022d715fd97d7eac44edfdcf290a92369437363503e7c77",
+          "sha1": "6db85373b9685fef7fb780b5b8fde0b97f4bb3f9",
+          "md5": "12817650ef8bfd994298917cdecfd858"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-css",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-ext",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-xml",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "xml-dtd",
+          "version": {
+            "requires": "4.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-dom-1.2.6.jar",
+          "url": "echosvg-dom-1.2.6.jar",
+          "size": 200942,
+          "sha512": "ca0d3915b982970945bb4825ec9462fdb6fd0c9e16b77d5a9b5560db35a6d6534e07ab752a55e724f6e28b1bd2026fb8b2c09196491bf7b880cd6bfe84b71323",
+          "sha256": "478e0d5fab1d80e77022d715fd97d7eac44edfdcf290a92369437363503e7c77",
+          "sha1": "6db85373b9685fef7fb780b5b8fde0b97f4bb3f9",
+          "md5": "12817650ef8bfd994298917cdecfd858"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-dom-1.2.6-sources.jar",
+          "url": "echosvg-dom-1.2.6-sources.jar",
+          "size": 171763,
+          "sha512": "048bf1bda45ed8cfd7ba62aa80f6417d7926f9178796e455991d39dab0d43573eea762dbfe4c7c8fb83cd23bb5e595e0ff2a8dbc712ff9e2584fa1d30472e371",
+          "sha256": "9d68b9f517947a690decf0e9e189b0aa8f7da956a24c8d24375cb60f53d4a0b6",
+          "sha1": "5ca765b4a0f023da88afec6ed06c478a0834852f",
+          "md5": "905feb76c0f3c2ff916a2a0ae9047022"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-parser",
+    "version": "1.2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-awt-util",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-xml",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "svgom-api",
+          "version": {
+            "requires": "1.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-parser-1.2.6.jar",
+          "url": "echosvg-parser-1.2.6.jar",
+          "size": 77678,
+          "sha512": "ed255f1cd177192ad628efcc646d91cefc91f8e0e8b332c74c64dc0ca12d9f27789f352d9abd1ce1f99b4525df3a102f25946b3ff0e5e8d71be71311edb2621d",
+          "sha256": "fa7b44541075ad46126d78bd3af2251b0c092030b6456eda548f59290d31be3f",
+          "sha1": "6d578a05db345850bbf31a1e8feb00b7b5766771",
+          "md5": "0cb7349a6363ca3315424bdcb1297b4e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-awt-util",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-xml",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "svgom-api",
+          "version": {
+            "requires": "1.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-parser-1.2.6.jar",
+          "url": "echosvg-parser-1.2.6.jar",
+          "size": 77678,
+          "sha512": "ed255f1cd177192ad628efcc646d91cefc91f8e0e8b332c74c64dc0ca12d9f27789f352d9abd1ce1f99b4525df3a102f25946b3ff0e5e8d71be71311edb2621d",
+          "sha256": "fa7b44541075ad46126d78bd3af2251b0c092030b6456eda548f59290d31be3f",
+          "sha1": "6d578a05db345850bbf31a1e8feb00b7b5766771",
+          "md5": "0cb7349a6363ca3315424bdcb1297b4e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-parser-1.2.6-sources.jar",
+          "url": "echosvg-parser-1.2.6-sources.jar",
+          "size": 83542,
+          "sha512": "02cd814d40eb3a76b2a633c0baedb613cdd0fdb360f113754c1fc4d603494e2f14f576bb5ff6bafd62e80c8634a1425424c28f27fefb4b5cf5f32dbfdd829b80",
+          "sha256": "6daf376e06f2146046a0636e0c82db9e1b4b33ac6ebcf2d718bd1181c37b4a72",
+          "sha1": "173ecd12c079c1daf57c9bd3eebdf7e96dcadfc2",
+          "md5": "475eeddbeb32d7967847c399babe0261"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-bridge",
+    "version": "1.2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-anim",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-gvt",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-script",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.graphics",
+          "module": "legacy-colors",
+          "version": {
+            "requires": "1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-bridge-1.2.6.jar",
+          "url": "echosvg-bridge-1.2.6.jar",
+          "size": 727962,
+          "sha512": "ca0c689818943d1c6263a88021039b245529efe87d8d43a196a371be1b792d5e02e2f21230a83fd84e8422c114b457b6a16690a8953ee40a9ff0fb79f6ec6c29",
+          "sha256": "422d330df5ad9f374549509db3015640862daf93d84b7e827314a51c77de0f5e",
+          "sha1": "57c945cbc7df58d2ef05041fb844667c4bd41097",
+          "md5": "8bc2e402210bc1a33a35b8adfc477052"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-anim",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-gvt",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-script",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.graphics",
+          "module": "legacy-colors",
+          "version": {
+            "requires": "1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-bridge-1.2.6.jar",
+          "url": "echosvg-bridge-1.2.6.jar",
+          "size": 727962,
+          "sha512": "ca0c689818943d1c6263a88021039b245529efe87d8d43a196a371be1b792d5e02e2f21230a83fd84e8422c114b457b6a16690a8953ee40a9ff0fb79f6ec6c29",
+          "sha256": "422d330df5ad9f374549509db3015640862daf93d84b7e827314a51c77de0f5e",
+          "sha1": "57c945cbc7df58d2ef05041fb844667c4bd41097",
+          "md5": "8bc2e402210bc1a33a35b8adfc477052"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-bridge-1.2.6-sources.jar",
+          "url": "echosvg-bridge-1.2.6-sources.jar",
+          "size": 493148,
+          "sha512": "6bbf83dea3c7eb96368cc1b660c0802537eab3ad8656479fc95949d2be70db299978a9e891a71530f5accd0e50ec05b78805ea2d22566cd32fd7eae51fbdf149",
+          "sha256": "02938899c2dd5e7d86874305baf442ebb7b6235462a70ed812153da3d188c6cc",
+          "sha1": "78745ee8a2b20dc65c69e509b974fea6f3326e91",
+          "md5": "08a9a77e657e92f194c702d3db4bbccf"
+        }
+      ]
+    }
+  ]
+}

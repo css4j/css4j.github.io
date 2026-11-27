@@ -1,0 +1,105 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-script",
+    "version": "1.2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.7.15.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-script-1.2.6.jar",
+          "url": "echosvg-script-1.2.6.jar",
+          "size": 27044,
+          "sha512": "acc038a2a8cb10269604a4df8beb5e7864c6705b947301c9b10925cd84731aedb77545796cdc2a7115daaecf934c3aac08f207df090988ee6d535df70461e8e6",
+          "sha256": "c81309e6cf39b5b9d78a79863d7b99b8b5a9a37ed3f8e86dedccd2411903586f",
+          "sha1": "81c835a922f0705fa2b9722a185c8a2adeb96b0f",
+          "md5": "8a7ee9d1f8bee55c4c1e89329eef9ab0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-anim",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.7.15.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-script-1.2.6.jar",
+          "url": "echosvg-script-1.2.6.jar",
+          "size": 27044,
+          "sha512": "acc038a2a8cb10269604a4df8beb5e7864c6705b947301c9b10925cd84731aedb77545796cdc2a7115daaecf934c3aac08f207df090988ee6d535df70461e8e6",
+          "sha256": "c81309e6cf39b5b9d78a79863d7b99b8b5a9a37ed3f8e86dedccd2411903586f",
+          "sha1": "81c835a922f0705fa2b9722a185c8a2adeb96b0f",
+          "md5": "8a7ee9d1f8bee55c4c1e89329eef9ab0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-script-1.2.6-sources.jar",
+          "url": "echosvg-script-1.2.6-sources.jar",
+          "size": 29669,
+          "sha512": "71bfe0875b7d4dc8daf0c3e8df9106082dc03576ebc89c68e12c57146d16df8fc26b150568ac9fe9eaa9674b9c738f224dd2980a77f93e5edb72372f4a2da998",
+          "sha256": "bfac5c77652a37372fb4a81dae7f5c5264db98d516f93baf36a164d7131cf938",
+          "sha1": "ebf0a013248dd6bd6226f5693bd1167627bb414c",
+          "md5": "0c260af06ce6d37867ebdaead694252b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-gui-util",
+    "version": "1.2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-util",
+          "version": {
+            "requires": "1.2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-gui-util-1.2.6.jar",
+          "url": "echosvg-gui-util-1.2.6.jar",
+          "size": 176417,
+          "sha512": "46cfebee7cd6e773554384d901a6a34e9f7bada1f879e32aa04436c59685906c5f32d5c6926e991d0a840ddc9fab89661f1304c2fcf77aa50b48a9701be40403",
+          "sha256": "30bc35fc059eca881c060f8f1f8bfb2cffa87053ec6d5ec70df89b751647b2c6",
+          "sha1": "43f88102cbc23305f07b4a53432c0d062602f2fc",
+          "md5": "58d7d7e0dde0e9e8aae7be5d6e32667a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-xml",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-util",
+          "version": {
+            "requires": "1.2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-gui-util-1.2.6.jar",
+          "url": "echosvg-gui-util-1.2.6.jar",
+          "size": 176417,
+          "sha512": "46cfebee7cd6e773554384d901a6a34e9f7bada1f879e32aa04436c59685906c5f32d5c6926e991d0a840ddc9fab89661f1304c2fcf77aa50b48a9701be40403",
+          "sha256": "30bc35fc059eca881c060f8f1f8bfb2cffa87053ec6d5ec70df89b751647b2c6",
+          "sha1": "43f88102cbc23305f07b4a53432c0d062602f2fc",
+          "md5": "58d7d7e0dde0e9e8aae7be5d6e32667a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-gui-util-1.2.6-sources.jar",
+          "url": "echosvg-gui-util-1.2.6-sources.jar",
+          "size": 120041,
+          "sha512": "4266e446705297ef0b492ac451dc1e5839c46763edc77c4443248d54caf5be886b2d1dfd763309f2d9315b6d514f906e92819e320782dbbca56b4beae42afef5",
+          "sha256": "887303d47fda3ce07c6d301e416309749347a0fdc9c96128db70d9c0d260dc1a",
+          "sha1": "e81203cf6ecd1870b0b4776e84a9bb8ff116e1ad",
+          "md5": "848246e6535b90eff8517cf5319c2452"
+        }
+      ]
+    }
+  ]
+}

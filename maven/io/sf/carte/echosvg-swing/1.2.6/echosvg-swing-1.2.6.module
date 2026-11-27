@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-swing",
+    "version": "1.2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-bridge",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-gui-util",
+          "version": {
+            "requires": "1.2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-swing-1.2.6.jar",
+          "url": "echosvg-swing-1.2.6.jar",
+          "size": 194627,
+          "sha512": "b73c910e4d202e850b90afab36c2400e14a393c14134f71549bc5dfbcd32666455f89585368264306398845d7bb1a232656e551dd731d9c93eb557d811f82495",
+          "sha256": "4c203721ad741d9ec758c6ea7dcd3ad024984bb1bd80c78fb87047ba0433f70c",
+          "sha1": "bfe301ec88ed2f645ee20800b97a7da9f011d71a",
+          "md5": "5862027dd150908522c375f3e9f810f6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-bridge",
+          "version": {
+            "requires": "1.2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-gui-util",
+          "version": {
+            "requires": "1.2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-swing-1.2.6.jar",
+          "url": "echosvg-swing-1.2.6.jar",
+          "size": 194627,
+          "sha512": "b73c910e4d202e850b90afab36c2400e14a393c14134f71549bc5dfbcd32666455f89585368264306398845d7bb1a232656e551dd731d9c93eb557d811f82495",
+          "sha256": "4c203721ad741d9ec758c6ea7dcd3ad024984bb1bd80c78fb87047ba0433f70c",
+          "sha1": "bfe301ec88ed2f645ee20800b97a7da9f011d71a",
+          "md5": "5862027dd150908522c375f3e9f810f6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-swing-1.2.6-sources.jar",
+          "url": "echosvg-swing-1.2.6-sources.jar",
+          "size": 100778,
+          "sha512": "7f532151bbfe5bfbfe3d4dd3fb3de49eaeb7fdac9a4bfd07d784520a4a73f7ccb142ed5212e731c5a0ff5ad1dee1496b345bc7d585b57739e273b4583706a8b5",
+          "sha256": "703468b5bb0fb04c486eea3ce5bc2f3a348065c1b65c19be6aada605684c8c4e",
+          "sha1": "9541136a0462451ea5080908946299a878e6e2e9",
+          "md5": "6d00f3e7c2e9c68652f4d6ecaf1cfc6e"
+        }
+      ]
+    }
+  ]
+}
