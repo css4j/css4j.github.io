@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-transcoder",
+    "version": "2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-api",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-svg",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-svg2svg",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-tosvg",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-transcoder-2.6.jar",
+          "url": "echosvg-transcoder-2.6.jar",
+          "size": 5453,
+          "sha512": "173e8e6a66cd8ce65cec0732c3c2a6c265f6529242fdf6d6995b377c59d677b6835cf464b12a0db722f03223c63a02dce5a3a5a589de0191f6ae577e32809d4e",
+          "sha256": "237f05481c6ceddce753fb7a965c56bee6bb16475cc8d90dbcfe872edc4c7b39",
+          "sha1": "cbfd57f6c2aa776547e29791a0a1d8a4e9de125f",
+          "md5": "622be8d0985e4011416986499108243c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-api",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-svg",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-svg2svg",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-tosvg",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-transcoder-2.6.jar",
+          "url": "echosvg-transcoder-2.6.jar",
+          "size": 5453,
+          "sha512": "173e8e6a66cd8ce65cec0732c3c2a6c265f6529242fdf6d6995b377c59d677b6835cf464b12a0db722f03223c63a02dce5a3a5a589de0191f6ae577e32809d4e",
+          "sha256": "237f05481c6ceddce753fb7a965c56bee6bb16475cc8d90dbcfe872edc4c7b39",
+          "sha1": "cbfd57f6c2aa776547e29791a0a1d8a4e9de125f",
+          "md5": "622be8d0985e4011416986499108243c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-transcoder-2.6-sources.jar",
+          "url": "echosvg-transcoder-2.6-sources.jar",
+          "size": 5747,
+          "sha512": "3f40d63ccbad72408f9ed7482540c837a8f08c99c82b4d15795fe51be198f85b0f2ff4db3518e2be0f6a2f22986b237d8ff8a378c12014d45ad1df666538529f",
+          "sha256": "a03c19f827e76123caa4b3d2bbc463e429f50c7439e48cc47c9fb95d48c95899",
+          "sha1": "a36bfb1d7535f6bbe8b26946c5dd861d1a9f685f",
+          "md5": "1d24d07243ba82f71ab542065274836c"
+        }
+      ]
+    }
+  ]
+}

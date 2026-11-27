@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-anim",
+    "version": "2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-svg-dom",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-anim-2.6.jar",
+          "url": "echosvg-anim-2.6.jar",
+          "size": 512178,
+          "sha512": "c27a534e088b935810f0100ad9374c15599e2824d604e5fb72d22a647578d8371bdfc61daac4465c2d47f2d6b8b5dcdcc0ad465e0214b437539c3ef066aa6c1a",
+          "sha256": "1e761318ced9f2a1ad5e174d511b5a2a441402db28a17200f093f04a2bf99b2e",
+          "sha1": "89695634d20e8e5ea17ee6409882ca4593f2b8f4",
+          "md5": "fe38160c1bf7746544c4139d7faddc1c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-svg-dom",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-anim-2.6.jar",
+          "url": "echosvg-anim-2.6.jar",
+          "size": 512178,
+          "sha512": "c27a534e088b935810f0100ad9374c15599e2824d604e5fb72d22a647578d8371bdfc61daac4465c2d47f2d6b8b5dcdcc0ad465e0214b437539c3ef066aa6c1a",
+          "sha256": "1e761318ced9f2a1ad5e174d511b5a2a441402db28a17200f093f04a2bf99b2e",
+          "sha1": "89695634d20e8e5ea17ee6409882ca4593f2b8f4",
+          "md5": "fe38160c1bf7746544c4139d7faddc1c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-anim-2.6-sources.jar",
+          "url": "echosvg-anim-2.6-sources.jar",
+          "size": 381078,
+          "sha512": "2d4888f5116e5dc4584b840161b0d2e4d9c5d2661e3edc29bc4c4d5b0f95dbfc947e5f7f77231911f361bdb76104d7ed3739997045396dab95fe0160a7ebcd0a",
+          "sha256": "7087afc71cddc73d59f7d72b76bf10e7ca528f6a1652c34b0bd7cf3f765eb630",
+          "sha1": "941c7fd81ddc13e5e8b2b4cc1203261f5351a023",
+          "md5": "6cfcc677f73dc5919008246e10f92b64"
+        }
+      ]
+    }
+  ]
+}

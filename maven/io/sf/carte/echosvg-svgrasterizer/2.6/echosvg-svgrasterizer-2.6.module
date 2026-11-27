@@ -1,0 +1,105 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-svgrasterizer",
+    "version": "2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-api",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-svgrasterizer-2.6.jar",
+          "url": "echosvg-svgrasterizer-2.6.jar",
+          "size": 59388,
+          "sha512": "c13e88d26c8cf87d21a27f6def3705597861a2fdf6da3ac6ccb6f4cfd150a7289cab3d1a2ea4f2c255f68e532c7a87bb257479a700029d1a86c2c4060938fd0b",
+          "sha256": "01f4ace913238eea232948b3cb17fb5d8d1d67c6eb03386dcdc330d3ff9c1711",
+          "sha1": "0af91d9550f5a2587698e68d312b52572697da45",
+          "md5": "218432f928fc9f01c04e4d817d69c460"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-svg",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-api",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-svgrasterizer-2.6.jar",
+          "url": "echosvg-svgrasterizer-2.6.jar",
+          "size": 59388,
+          "sha512": "c13e88d26c8cf87d21a27f6def3705597861a2fdf6da3ac6ccb6f4cfd150a7289cab3d1a2ea4f2c255f68e532c7a87bb257479a700029d1a86c2c4060938fd0b",
+          "sha256": "01f4ace913238eea232948b3cb17fb5d8d1d67c6eb03386dcdc330d3ff9c1711",
+          "sha1": "0af91d9550f5a2587698e68d312b52572697da45",
+          "md5": "218432f928fc9f01c04e4d817d69c460"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-svgrasterizer-2.6-sources.jar",
+          "url": "echosvg-svgrasterizer-2.6-sources.jar",
+          "size": 36473,
+          "sha512": "53e3d402cc2ecd4c69e54d5840a873138178f805e1abd3f2410dd2d42fd4377ccdadc5638c75d2df6ab613d579bf4668e57da0711ccba95296d8f86a9cc19947",
+          "sha256": "39e28a107c2ba400737c8c28bff77d6a27f7d0b2fa82e4218c7eebafe479a9d6",
+          "sha1": "e8ce379603dd395d20913ca0af921af511511e15",
+          "md5": "f25f65baf55b8842320f7fcfc8e9ce65"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-dom",
+    "version": "2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-css",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-ext",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-xml",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-dom-2.6.jar",
+          "url": "echosvg-dom-2.6.jar",
+          "size": 202021,
+          "sha512": "18010eb1cb3d4f7d7a0978d84767303807f95316f938355f84b68251def5ffad0a9f720a19fb03a3058b0594798927c3c55d767639f02ffd3201c3654e3c53f7",
+          "sha256": "12137bb199ff9664f816ef4cdb83f3e651c66781350abdee0476ee28e7b7a18a",
+          "sha1": "5d06b45f7944401724b3c2ed550d1c17f53700aa",
+          "md5": "a29c26d89810e0879fcecc37bc34ed39"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "xml-dtd",
+          "version": {
+            "requires": "4.3"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-css",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-ext",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-xml",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-dom-2.6.jar",
+          "url": "echosvg-dom-2.6.jar",
+          "size": 202021,
+          "sha512": "18010eb1cb3d4f7d7a0978d84767303807f95316f938355f84b68251def5ffad0a9f720a19fb03a3058b0594798927c3c55d767639f02ffd3201c3654e3c53f7",
+          "sha256": "12137bb199ff9664f816ef4cdb83f3e651c66781350abdee0476ee28e7b7a18a",
+          "sha1": "5d06b45f7944401724b3c2ed550d1c17f53700aa",
+          "md5": "a29c26d89810e0879fcecc37bc34ed39"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-dom-2.6-sources.jar",
+          "url": "echosvg-dom-2.6-sources.jar",
+          "size": 172642,
+          "sha512": "2ca05adcefdbbfb0e1217ac2802c34754bb8a172b34d2848befde25d1c925a7a57229141deadbe7fd89e1368407d39b04184193a2a918d90bcea5cfad00a6c48",
+          "sha256": "e7470a4869d7c4bf06feb786fcc720f460a8d0bc94edfd5b723ef15ed5a35f23",
+          "sha1": "7d26fb32fb842412e9d8781eaa41224d67816cd2",
+          "md5": "1b548298d83b4a02e0f0a6eabb487594"
+        }
+      ]
+    }
+  ]
+}

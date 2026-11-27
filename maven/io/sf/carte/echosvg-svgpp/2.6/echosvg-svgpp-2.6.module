@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-svgpp",
+    "version": "2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "echosvg-svgpp-2.6.jar",
+          "url": "echosvg-svgpp-2.6.jar",
+          "size": 18721,
+          "sha512": "8cbec0165822ba9715ac30b5599fc38fd6730ce8ba14b3c90e374b911d14769e050189064a351345228826cc743a810994f7459ccabb253faf9e00108afbdfbb",
+          "sha256": "c52280baae66c71155a7a8de11c4e0e06bdaf6a54a9c21356f3b5e122970bf3f",
+          "sha1": "b6e126f7c881afbb06e4710f14bda3dc4fecb7b2",
+          "md5": "aeffd0476136a265b910bfb713d1ccb1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder-svg2svg",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-svgpp-2.6.jar",
+          "url": "echosvg-svgpp-2.6.jar",
+          "size": 18721,
+          "sha512": "8cbec0165822ba9715ac30b5599fc38fd6730ce8ba14b3c90e374b911d14769e050189064a351345228826cc743a810994f7459ccabb253faf9e00108afbdfbb",
+          "sha256": "c52280baae66c71155a7a8de11c4e0e06bdaf6a54a9c21356f3b5e122970bf3f",
+          "sha1": "b6e126f7c881afbb06e4710f14bda3dc4fecb7b2",
+          "md5": "aeffd0476136a265b910bfb713d1ccb1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-svgpp-2.6-sources.jar",
+          "url": "echosvg-svgpp-2.6-sources.jar",
+          "size": 9903,
+          "sha512": "755132ef083994f9c64cded4c3ee4e7915eae23fbb85106f2f8598e7cdee61df91ba9bb2d3adc208cfb3546000a9d2994fec1a2c3479ae779aaa69c007a06b11",
+          "sha256": "db3f7f402bdfa51ded12c77aae025f1abc79bcd14fc282af0c3d7ccdb1634095",
+          "sha1": "d53194331265ebd11ef01d95e9e0c08ff7331926",
+          "md5": "a57e0ec8644de38925379def4b6a7fba"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-ext-swing",
+    "version": "2.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "echosvg-ext-swing-2.6.jar",
+          "url": "echosvg-ext-swing-2.6.jar",
+          "size": 26188,
+          "sha512": "7ed80173b02a44eb634311c2cdd32e7949c4eaa867c53255595f2dbbf21eb0899bf544d3c6b8e447b9a702ad8a347dc7502aae98879ac8bfe56a8302f4c36f09",
+          "sha256": "425f4868e2d4c560542091ef37e4c979c5226194c0a0e7a3861b171699b5c3a6",
+          "sha1": "cb68a220fcd37d8f415f9e01c4ed5bf24879198f",
+          "md5": "0900091ad2f3928012c3958806eedba9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "2.6"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-util",
+          "version": {
+            "requires": "2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-ext-swing-2.6.jar",
+          "url": "echosvg-ext-swing-2.6.jar",
+          "size": 26188,
+          "sha512": "7ed80173b02a44eb634311c2cdd32e7949c4eaa867c53255595f2dbbf21eb0899bf544d3c6b8e447b9a702ad8a347dc7502aae98879ac8bfe56a8302f4c36f09",
+          "sha256": "425f4868e2d4c560542091ef37e4c979c5226194c0a0e7a3861b171699b5c3a6",
+          "sha1": "cb68a220fcd37d8f415f9e01c4ed5bf24879198f",
+          "md5": "0900091ad2f3928012c3958806eedba9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-ext-swing-2.6-sources.jar",
+          "url": "echosvg-ext-swing-2.6-sources.jar",
+          "size": 18304,
+          "sha512": "389b775451bf9d58eea864eacad5abd83e1883af1d123692869697118a241d76a14482758b83e90911bf482e27eb8ceee430fa8a549cfab77f0e76d7dc30b240",
+          "sha256": "f152ba79f2b696cd38b041e93addb60d5b0118412f2eaa677dcbb476bebdc9b2",
+          "sha1": "b9291e805b5286cbffcda8de7410de5bf33cac84",
+          "md5": "ad6806de6854abbeff92c6191fc093f8"
+        }
+      ]
+    }
+  ]
+}
