@@ -1,0 +1,105 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-awt-util",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-util",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-awt-util-3.0.jar",
+          "url": "echosvg-awt-util-3.0.jar",
+          "size": 427702,
+          "sha512": "be4c94378c797449e2e1dfc64e9082e3bb0219555c3497978e078fdf3599d2daa6c1b0f3c1e361379eedf6aa0b27406133fb38230a445b171f7c35fb405b0168",
+          "sha256": "c99b1932cad87070338247a3f35a05427d2d9d7b1f249d8189fb41b8a594d429",
+          "sha1": "31816988df6dda5755df698aeb3bbef549f42388",
+          "md5": "80d9641f0eb062e6bd2ff3268775cefc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-util",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-awt-util-3.0.jar",
+          "url": "echosvg-awt-util-3.0.jar",
+          "size": 427702,
+          "sha512": "be4c94378c797449e2e1dfc64e9082e3bb0219555c3497978e078fdf3599d2daa6c1b0f3c1e361379eedf6aa0b27406133fb38230a445b171f7c35fb405b0168",
+          "sha256": "c99b1932cad87070338247a3f35a05427d2d9d7b1f249d8189fb41b8a594d429",
+          "sha1": "31816988df6dda5755df698aeb3bbef549f42388",
+          "md5": "80d9641f0eb062e6bd2ff3268775cefc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-awt-util-3.0-sources.jar",
+          "url": "echosvg-awt-util-3.0-sources.jar",
+          "size": 393461,
+          "sha512": "cc84ee56fd3023919dc89424ab77d7b23d55cf63845030dd1f080253d1151778f2c49399d98087dc12472ada115bce53513046b1339e2dc861520323d83a742f",
+          "sha256": "edb3d2548e571c9afae91b97637b1ee8daa38228f8dfc6bd5af8b8842a278d42",
+          "sha1": "df836e250d742f721369e88ff3a9ecc50c73f2a5",
+          "md5": "29838723a5089678a808e85686548e4e"
+        }
+      ]
+    }
+  ]
+}

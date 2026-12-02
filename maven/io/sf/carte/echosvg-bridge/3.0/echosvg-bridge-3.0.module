@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-bridge",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-anim",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-gvt",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-script",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-bridge-3.0.jar",
+          "url": "echosvg-bridge-3.0.jar",
+          "size": 760314,
+          "sha512": "5c2e72108e82a39d9e2500cd32a4e4e141b7ff473d41b5022387cfe87f6189115c1a0a1a01e07a8618e9800471f07bb25201cb7870a7e012fcadd31f83f3a22c",
+          "sha256": "fd527c7db2d54fd23f429957a268fec9ce18c164267985b8b4e041fb454aaadb",
+          "sha1": "b54fc08dcc0b00b4321f5e17c38004bdc13f162b",
+          "md5": "bd1994fe7aa2def6e2cd94e543c2c8a8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-anim",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-gvt",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-script",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-bridge-3.0.jar",
+          "url": "echosvg-bridge-3.0.jar",
+          "size": 760314,
+          "sha512": "5c2e72108e82a39d9e2500cd32a4e4e141b7ff473d41b5022387cfe87f6189115c1a0a1a01e07a8618e9800471f07bb25201cb7870a7e012fcadd31f83f3a22c",
+          "sha256": "fd527c7db2d54fd23f429957a268fec9ce18c164267985b8b4e041fb454aaadb",
+          "sha1": "b54fc08dcc0b00b4321f5e17c38004bdc13f162b",
+          "md5": "bd1994fe7aa2def6e2cd94e543c2c8a8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-bridge-3.0-sources.jar",
+          "url": "echosvg-bridge-3.0-sources.jar",
+          "size": 502238,
+          "sha512": "4785d703c49512b738d158c65f0c9a6d90b9eeb00047322a5efb54b1f3ee39ae945b27c7f2b1daa7711a9b0a554bb416127a285c06c1cdd759132b824e8ed17f",
+          "sha256": "13d599230a620a55919efd8e506d1c7783ec23438d019f998eeb3efbd174f9a2",
+          "sha1": "0c83ce820d9dfdf7d316a634a66bbd37995e3a42",
+          "md5": "451df693f345991f4283ee7e854986a5"
+        }
+      ]
+    }
+  ]
+}

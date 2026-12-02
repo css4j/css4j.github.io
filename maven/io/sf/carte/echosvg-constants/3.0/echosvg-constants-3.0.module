@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-constants",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "echosvg-constants-3.0.jar",
+          "url": "echosvg-constants-3.0.jar",
+          "size": 7186,
+          "sha512": "c3c333967e72d0aef80e5e1aff0021ecfaee1f827645fdba3d522d47b57e234d898a4a3569591b8416055a3ad92959242d51b9f5348e3c1e4a3aa28cfc406a0e",
+          "sha256": "2c8ff16463379349a1519e5edb95f18b1ddfc34716cd13cae0bdce13c85f5ab8",
+          "sha1": "3d50c42f9db5b01189fbdf7f7deb1e4217e2d906",
+          "md5": "dbd2b7fd6021e88864f440bb37253faf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-constants-3.0.jar",
+          "url": "echosvg-constants-3.0.jar",
+          "size": 7186,
+          "sha512": "c3c333967e72d0aef80e5e1aff0021ecfaee1f827645fdba3d522d47b57e234d898a4a3569591b8416055a3ad92959242d51b9f5348e3c1e4a3aa28cfc406a0e",
+          "sha256": "2c8ff16463379349a1519e5edb95f18b1ddfc34716cd13cae0bdce13c85f5ab8",
+          "sha1": "3d50c42f9db5b01189fbdf7f7deb1e4217e2d906",
+          "md5": "dbd2b7fd6021e88864f440bb37253faf"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-constants-3.0-sources.jar",
+          "url": "echosvg-constants-3.0-sources.jar",
+          "size": 7611,
+          "sha512": "b6cb2f1ee003d013388bfd6b28d174440a790a042e2d319c13c3f9aa9da525981a2c446d45bfa1e92f94a589bfff2b45b78822a312a0ce7f1290df311ccba7bb",
+          "sha256": "2a034520d0409cdc866fbcfd11c9b6155bb1be47388b5faa71f10bc86d8d3a17",
+          "sha1": "72b48fd606f3e29381fe8edad29393f9845f284e",
+          "md5": "58b8e2c4a2f1d34024a186435de23a54"
+        }
+      ]
+    }
+  ]
+}

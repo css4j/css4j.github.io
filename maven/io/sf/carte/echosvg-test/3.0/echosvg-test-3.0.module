@@ -1,0 +1,133 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-test",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-swing",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-test-3.0.jar",
+          "url": "echosvg-test-3.0.jar",
+          "size": 31559,
+          "sha512": "5bb9956cae09751eb22007802f1740ef2e039a06aa2116bdfa1cc6adf0750b89115c14b14afbf7e571ce7a97054af20f99f36640afeeeac43d4549349015e599",
+          "sha256": "aadc0260149d2d2c7f38388677d2db3ee1a654f5acc96b4b66e127334c7ca870",
+          "sha1": "c2d4adfc0dea8d312b599c699e42413a680d0455",
+          "md5": "4ead728ef311e75394ea4d60dad9dd2c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-extension",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-transcoder",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-test-util",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-codec",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-swing",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-test-3.0.jar",
+          "url": "echosvg-test-3.0.jar",
+          "size": 31559,
+          "sha512": "5bb9956cae09751eb22007802f1740ef2e039a06aa2116bdfa1cc6adf0750b89115c14b14afbf7e571ce7a97054af20f99f36640afeeeac43d4549349015e599",
+          "sha256": "aadc0260149d2d2c7f38388677d2db3ee1a654f5acc96b4b66e127334c7ca870",
+          "sha1": "c2d4adfc0dea8d312b599c699e42413a680d0455",
+          "md5": "4ead728ef311e75394ea4d60dad9dd2c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-test-3.0-sources.jar",
+          "url": "echosvg-test-3.0-sources.jar",
+          "size": 19606,
+          "sha512": "c1dc551261767d45f0278f722eb8f17986635b790b0916dbb97063564681119962bc9f684715ac29201448ec446df7d916ca2ec9816b1f089db1da093cd88cb0",
+          "sha256": "7f9383ec35abc9e2333aab7bc8f2eb88eef44000ee2c95c6bf666cc4ece66369",
+          "sha1": "8129aef7986e4faf7bcdb70faf556c4127dbd09a",
+          "md5": "2052751d86ebe25c0351271f752bd162"
+        }
+      ]
+    }
+  ]
+}

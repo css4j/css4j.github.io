@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-ttf2svg",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "echosvg-ttf2svg-3.0.jar",
+          "url": "echosvg-ttf2svg-3.0.jar",
+          "size": 6613,
+          "sha512": "f0335fc3985f779ddd8e9ca850a0685921a285be54046fd108da0045bd9c0673b832d64fa232d2c11cb8943258270e1d0c90c0affa012f444044e8ed7feb1ae7",
+          "sha256": "3a7e4ad3c81a6ecae821d4d8b1e5879ac4069cf5dc89a793ea4909e9cd7d1056",
+          "sha1": "330280f65641874d53914c70ed44c1b07b2be20e",
+          "md5": "541a2d392a95c448e0dccb2bfb6581e7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-svggen",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-ttf2svg-3.0.jar",
+          "url": "echosvg-ttf2svg-3.0.jar",
+          "size": 6613,
+          "sha512": "f0335fc3985f779ddd8e9ca850a0685921a285be54046fd108da0045bd9c0673b832d64fa232d2c11cb8943258270e1d0c90c0affa012f444044e8ed7feb1ae7",
+          "sha256": "3a7e4ad3c81a6ecae821d4d8b1e5879ac4069cf5dc89a793ea4909e9cd7d1056",
+          "sha1": "330280f65641874d53914c70ed44c1b07b2be20e",
+          "md5": "541a2d392a95c448e0dccb2bfb6581e7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-ttf2svg-3.0-sources.jar",
+          "url": "echosvg-ttf2svg-3.0-sources.jar",
+          "size": 7250,
+          "sha512": "c94f74a0325426f511c39e5a840cc984ce8297e204ab55ce3191a1343df15fcce76ff3bab28781fc0cb564ae500629dd54a0fba77ca92b79e870a8befcbbb517",
+          "sha256": "0fc9e85280f1f70595407877b228f98083ba7d1afdd0be8f4fe4e5aab3967609",
+          "sha1": "4ac77bb959b22ae55d07a1838d15f275c39139f1",
+          "md5": "410f6d68913b652721c1fff3225560ec"
+        }
+      ]
+    }
+  ]
+}

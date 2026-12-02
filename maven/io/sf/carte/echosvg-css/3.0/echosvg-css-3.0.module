@@ -1,0 +1,161 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-css",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-util",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.w3",
+          "module": "domview-api",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "io.sf.w3",
+          "module": "cssom-api",
+          "version": {
+            "requires": "0.3"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "svgom-api",
+          "version": {
+            "requires": "1.1.4"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "css4j",
+          "version": {
+            "requires": "6.2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-css-3.0.jar",
+          "url": "echosvg-css-3.0.jar",
+          "size": 387940,
+          "sha512": "070a851a8402d22cc3ee73a28882280ac7946dbc35146592d37a8df62fd9e240caf2d47c863a16597f6b386497a43f7fcb7d1461f92f0ed49df6886fa68a2adf",
+          "sha256": "2c66ff0fc0e604e0975c4cfad8748702e51ef5218b60cc865672d207d4e081eb",
+          "sha1": "88382bab024dbf3d8bc6d6f4918adfbe568c9db9",
+          "md5": "cf7dab7c718f6ddb52d3bd5a619b4b76"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-i18n",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-util",
+          "version": {
+            "requires": "3.0"
+          }
+        },
+        {
+          "group": "io.sf.w3",
+          "module": "domview-api",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "io.sf.w3",
+          "module": "cssom-api",
+          "version": {
+            "requires": "0.3"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "svgom-api",
+          "version": {
+            "requires": "1.1.4"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "css4j",
+          "version": {
+            "requires": "6.2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-css-3.0.jar",
+          "url": "echosvg-css-3.0.jar",
+          "size": 387940,
+          "sha512": "070a851a8402d22cc3ee73a28882280ac7946dbc35146592d37a8df62fd9e240caf2d47c863a16597f6b386497a43f7fcb7d1461f92f0ed49df6886fa68a2adf",
+          "sha256": "2c66ff0fc0e604e0975c4cfad8748702e51ef5218b60cc865672d207d4e081eb",
+          "sha1": "88382bab024dbf3d8bc6d6f4918adfbe568c9db9",
+          "md5": "cf7dab7c718f6ddb52d3bd5a619b4b76"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-css-3.0-sources.jar",
+          "url": "echosvg-css-3.0-sources.jar",
+          "size": 273291,
+          "sha512": "2eb88bddc57459be9c632bba7df8fb7f80cffa9817854df640011e5cfc984eb0b336d7d5837716fbfa6a67a831c7503c07533c08673916ceb38939bed10cab19",
+          "sha256": "9419878e0f7a33a59ab9384c98530c8a11b4dd043136df641a56e76a6f0ea464",
+          "sha1": "a6710ebf99c18087cfe63dceecd484e236ea751c",
+          "md5": "b0454004241f224ce2b010ca764b76e1"
+        }
+      ]
+    }
+  ]
+}

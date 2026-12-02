@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-ext",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "echosvg-ext-3.0.jar",
+          "url": "echosvg-ext-3.0.jar",
+          "size": 9116,
+          "sha512": "935e88cdb5bd8d4252c297f3aba1b8bcfe1ed94144b9135c02b04213242a92998adf882b660d6b1317b153364846b10d9b6b0fb54884606aa7cda9a05919cd89",
+          "sha256": "118b56a3c911d0058abd643772f64f188f99e8fdddde6446bacf837c9f9f103b",
+          "sha1": "14d5eb6ef5cca7c2403f1ef53dc55ee9eb6b1345",
+          "md5": "4b726783bd3cca59eab4985f616eb43b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-ext-3.0.jar",
+          "url": "echosvg-ext-3.0.jar",
+          "size": 9116,
+          "sha512": "935e88cdb5bd8d4252c297f3aba1b8bcfe1ed94144b9135c02b04213242a92998adf882b660d6b1317b153364846b10d9b6b0fb54884606aa7cda9a05919cd89",
+          "sha256": "118b56a3c911d0058abd643772f64f188f99e8fdddde6446bacf837c9f9f103b",
+          "sha1": "14d5eb6ef5cca7c2403f1ef53dc55ee9eb6b1345",
+          "md5": "4b726783bd3cca59eab4985f616eb43b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-ext-3.0-sources.jar",
+          "url": "echosvg-ext-3.0-sources.jar",
+          "size": 14952,
+          "sha512": "63451fe5b74e3356d1005b76256ff361f6e23ee46c897cf930ad9333d3abc58ff2d399e18196469e2cf164bff26f750b0c0b0e0567ace74d99d4216a486166af",
+          "sha256": "cdbdf9e8d515365805f9599ccb99e39b3ed2f14e2ddded22963ad1fd71fd193e",
+          "sha1": "f0de21baf17146552286e532baa8d25b710939cf",
+          "md5": "7df943d3181fc18b093427fe476fabc3"
+        }
+      ]
+    }
+  ]
+}

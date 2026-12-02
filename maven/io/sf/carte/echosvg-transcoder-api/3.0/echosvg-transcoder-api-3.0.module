@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "echosvg-transcoder-api",
+    "version": "3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "echosvg-transcoder-api-3.0.jar",
+          "url": "echosvg-transcoder-api-3.0.jar",
+          "size": 24374,
+          "sha512": "4f1a7d2bf972e11171e5e004501506b3482a56cda238d1603eaa6cedd1b623cba2c30e954dc94a9dc313c377209e10ad9fe1e136683d214f4668f519208bb529",
+          "sha256": "1e8191b981ca063abdb4f55746a54f84eab5c4e517eac201a5045b669a9f466b",
+          "sha1": "f84de4d2efc2903b9e8c6dc49e385a34db9f29d0",
+          "md5": "e5cc4132f6a08b6270cc99387d2142bd"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "echosvg-dom",
+          "version": {
+            "requires": "3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "echosvg-transcoder-api-3.0.jar",
+          "url": "echosvg-transcoder-api-3.0.jar",
+          "size": 24374,
+          "sha512": "4f1a7d2bf972e11171e5e004501506b3482a56cda238d1603eaa6cedd1b623cba2c30e954dc94a9dc313c377209e10ad9fe1e136683d214f4668f519208bb529",
+          "sha256": "1e8191b981ca063abdb4f55746a54f84eab5c4e517eac201a5045b669a9f466b",
+          "sha1": "f84de4d2efc2903b9e8c6dc49e385a34db9f29d0",
+          "md5": "e5cc4132f6a08b6270cc99387d2142bd"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "echosvg-transcoder-api-3.0-sources.jar",
+          "url": "echosvg-transcoder-api-3.0-sources.jar",
+          "size": 33021,
+          "sha512": "d6f6cee3f7962c46da884597268fa24ef10c577d36eb2efa5ef5f7f692721e01b84f623e144d2c54e1259db4407195a9ddbb4dd016f7a3ebc1fc45bae8b43fd7",
+          "sha256": "c3916c01c5e366e2398a91d48011249be53a402500a66cc7ea83dd2b819e7d15",
+          "sha1": "7f6daa638a41acc2ddbc53092a3bf605f29be435",
+          "md5": "788aaf19d1e8e698073265e154880527"
+        }
+      ]
+    }
+  ]
+}
