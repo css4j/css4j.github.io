@@ -1,5 +1,6 @@
 ## repository-prefixes/2.0
 /com/github/css4j
+/io/github/carlosame
 /io/sf/carte
 /io/sf/graphics
 /io/sf/jclf
