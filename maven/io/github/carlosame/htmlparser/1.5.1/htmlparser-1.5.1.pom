@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.carlosame</groupId>
+  <artifactId>htmlparser</artifactId>
+  <version>1.5.1</version>
+  <description>The Validator.nu HTML Parser is an implementation of the HTML5 parsing algorithm in Java for applications.</description>
+  <url>https://github.com/carlosame/htmlparser</url>
+  <licenses>
+    <license>
+      <name>MIT license</name>
+      <url>https://raw.githubusercontent.com/carlosame/htmlparser/refs/heads/main/LICENSE.txt</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>hsivonen</id>
+      <name>Henri Sivonen</name>
+      <email>hsivonen@hsivonen.fi</email>
+      <url>https://hsivonen.fi/</url>
+      <organization>Mozilla Foundation</organization>
+      <organizationUrl>https://www.mozilla.org/</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/carlosame/htmlparser.git</connection>
+    <developerConnection>scm:git:git://git@github.com:carlosame/htmlparser.git</developerConnection>
+    <url>https://github.com/carlosame/htmlparser</url>
+  </scm>
+  <issueManagement>
+    <system>GitHub Issues</system>
+    <url>https://github.com/validator/htmlparser/issues</url>
+  </issueManagement>
+</project>

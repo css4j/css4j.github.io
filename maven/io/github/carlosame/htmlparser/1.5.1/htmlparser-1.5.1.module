@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.carlosame",
+    "module": "htmlparser",
+    "version": "1.5.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "htmlparser-1.5.1.jar",
+          "url": "htmlparser-1.5.1.jar",
+          "size": 302536,
+          "sha512": "e808a2d8532f21fad9afaa55bd94f5720953f7dff1bada57187e68687b9186076d4255e6bea2785481c29bd76f8ca2dcb0325b379a71905d0a1526363847bde5",
+          "sha256": "853eaec960e5ba430fcfcebe115e3cbbf604269092864a6120e7b09096019397",
+          "sha1": "f003191fc19d84620d06b0b57ee97fbe3a910e6f",
+          "md5": "99bee5d29307c345ea9dd514d3d9a4cd"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "htmlparser-1.5.1.jar",
+          "url": "htmlparser-1.5.1.jar",
+          "size": 302536,
+          "sha512": "e808a2d8532f21fad9afaa55bd94f5720953f7dff1bada57187e68687b9186076d4255e6bea2785481c29bd76f8ca2dcb0325b379a71905d0a1526363847bde5",
+          "sha256": "853eaec960e5ba430fcfcebe115e3cbbf604269092864a6120e7b09096019397",
+          "sha1": "f003191fc19d84620d06b0b57ee97fbe3a910e6f",
+          "md5": "99bee5d29307c345ea9dd514d3d9a4cd"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "htmlparser-1.5.1-javadoc.jar",
+          "url": "htmlparser-1.5.1-javadoc.jar",
+          "size": 466485,
+          "sha512": "49b443c2eb777c2050e1e0bfa056e6e9d5f64633d39d6121c2157401c43c00a402919b5978ab1a19052c37385f1b4acc7eeb8333f51cf5e465869d50ab4ac280",
+          "sha256": "b84d71d5fc5513f80af3fa899ae601c0df41fa998ccfd4b77b37a64c7cff73e5",
+          "sha1": "d7dc0a6f2677825c4bd6c4925ef647b03b6744ea",
+          "md5": "d5e89004dacbe10daa5036d98b9d23fa"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "htmlparser-1.5.1-sources.jar",
+          "url": "htmlparser-1.5.1-sources.jar",
+          "size": 278695,
+          "sha512": "10852c56a9edf350e16784bf526fb996a9f1b493930426023fd2845152c4c7b839f9d270689b26b947efb544d334f8095cd0cefe255d5724ec33e320124f4ef1",
+          "sha256": "cfc24fa53283a3a34692b50befed4759f6ce96cf6ff957abff18885a4e0bcb49",
+          "sha1": "a1f1aca073510f4d1ca4fad39472210f05f835fd",
+          "md5": "f924954a8581d15af709f6b2979842ee"
+        }
+      ]
+    }
+  ]
+}
