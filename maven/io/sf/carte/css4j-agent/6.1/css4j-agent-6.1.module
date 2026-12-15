@@ -1,0 +1,161 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.sf.carte",
+    "module": "css4j-agent",
+    "version": "6.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.sf.carte",
+          "module": "css4j",
+          "version": {
+            "strictly": "[5.3,)",
+            "requires": "[5.3,)",
+            "prefers": "6.2.2"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "xml-dtd",
+          "version": {
+            "requires": "[4.0.0,)",
+            "prefers": "4.3"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "[1.7.28,)",
+            "prefers": "2.0.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "css4j-agent-6.1.jar",
+          "url": "css4j-agent-6.1.jar",
+          "size": 117752,
+          "sha512": "c25808f872e6651c2fd0356437af01dd29605fddfa893c25dfe8483c9a5e7837601bb8d1ea289c7551e80c06c22dee4bc3dca82d9a1531349ede85ae25eb8744",
+          "sha256": "a0f4461a0418447e7bbbe9919dfb2381a8f1687ff9bb41da4417877e69636ad3",
+          "sha1": "f3454c998e12db5d259253ca43a065b1a38967a1",
+          "md5": "e7e4102b34d8ca0b6ea21e39b199ce2d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.carlosame",
+          "module": "htmlparser",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "css4j",
+          "version": {
+            "strictly": "[5.3,)",
+            "requires": "[5.3,)",
+            "prefers": "6.2.2"
+          }
+        },
+        {
+          "group": "io.sf.carte",
+          "module": "xml-dtd",
+          "version": {
+            "requires": "[4.0.0,)",
+            "prefers": "4.3"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "[1.7.28,)",
+            "prefers": "2.0.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "css4j-agent-6.1.jar",
+          "url": "css4j-agent-6.1.jar",
+          "size": 117752,
+          "sha512": "c25808f872e6651c2fd0356437af01dd29605fddfa893c25dfe8483c9a5e7837601bb8d1ea289c7551e80c06c22dee4bc3dca82d9a1531349ede85ae25eb8744",
+          "sha256": "a0f4461a0418447e7bbbe9919dfb2381a8f1687ff9bb41da4417877e69636ad3",
+          "sha1": "f3454c998e12db5d259253ca43a065b1a38967a1",
+          "md5": "e7e4102b34d8ca0b6ea21e39b199ce2d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "css4j-agent-6.1-javadoc.jar",
+          "url": "css4j-agent-6.1-javadoc.jar",
+          "size": 111048,
+          "sha512": "03f421476e19fd12bbea9177cab6783626f32b673e10309b9bffe872e56bd5438684ed9953a7c22d85a4bf8b3b0d5583bb2182905d36ab0beef49de10f10deb5",
+          "sha256": "a0e15aefdb8977536874be1218482e297a2f49f088b72b932322fd0d2fcf8165",
+          "sha1": "ec4eeb423f462ed5f8b01339c5d5e4d2747410c5",
+          "md5": "2f1a278099441d1c324e76a4c13bc9cb"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "css4j-agent-6.1-sources.jar",
+          "url": "css4j-agent-6.1-sources.jar",
+          "size": 110226,
+          "sha512": "6b6d61c2c58b96b97db761f4e870272c7975dfdee2e0bf740c5691ba2af2b61dd46de4b26bb335f4b21db920e1e8670fabe28365bae8083851d242af4be6cdb8",
+          "sha256": "51beeb2cd3622e651ba2ee49313d6f70f6f225508a1363d662267ca6684516d9",
+          "sha1": "43d3c860ec5497f9828f082424d562f30410794a",
+          "md5": "0f4faa928ff93b06fdd54a0f4ad2efa4"
+        }
+      ]
+    }
+  ]
+}
