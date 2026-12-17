@@ -134,6 +134,7 @@ conventions plugin):
         }
         content {
             includeGroupByRegex 'io\\.sf\\..*'
+            includeGroupByRegex 'io\\.github\\..*'
             includeGroup 'xmlpull'
             includeGroup 'xpp3'
         }
@@ -190,8 +191,8 @@ So you may want to add css4j's Maven repository to your POM file:
 (<code>io.sf.carte.doc.dom.CSSDOMImplementation</code>). But if you want to parse an existing document, the procedure depends on the type of document: to parse
 an XML document (including XHTML documents), you can use this library's <code>XMLDocumentBuilder</code> with the SAX parser provided by the JDK, while to parse
 an HTML one (or an XHTML document that does not use namespace prefixes) you can use the <a href="https://about.validator.nu/htmlparser/" target="_blank">validator.nu
-HTML5 parser</a> (be sure to use the latest version from the <a href="https://mvnrepository.com/artifact/nu.validator/htmlparser"><code>nu.validator</code>
-Maven group id</a>).</p>
+HTML5 parser</a> (be sure to use the latest version from the <a href="https://css4j.github.io/maven/io/github/carlosame/htmlparser/"><code>io.github.carlosame</code>
+Maven group id</a>, as releases from other groups are quite old).</p>
 <p>An example with that parser follows:</p>
 <pre class="code"><code class="language-java">import java.io.Reader;
 import org.xml.sax.InputSource;
@@ -299,6 +300,7 @@ build file:</p>
         }
         content {
             includeGroupByRegex 'io\\.sf\\..*'
+            includeGroupByRegex 'io\\.github\\..*'
             includeGroup 'xmlpull'
             includeGroup 'xpp3'
         }
