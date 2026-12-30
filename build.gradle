@@ -9,6 +9,15 @@
 
 // SPDX-License-Identifier: BSD-2-Clause OR BSD-3-Clause
 
+buildscript {
+	repositories {
+		mavenCentral()
+	}
+	dependencies {
+		classpath 'org.commonmark:commonmark:0.33.0'
+	}
+}
+
 plugins {
 	id 'java-library'
 }
@@ -69,4 +78,38 @@ test {
 
 tasks.withType(JavaCompile) {
 	options.encoding = 'UTF-8'
+}
+
+tasks.register('installGitHooks', Exec) {
+	group = 'git'
+	description = 'Configures Git to use the repository hooks.'
+
+	commandLine 'git', 'config', '--local',
+				'core.hooksPath', '.githooks'
+}
+
+import org.commonmark.parser.Parser
+import org.commonmark.renderer.html.HtmlRenderer
+
+tasks.register('mdToHtml') {
+	group = 'documentation'
+	description = 'Converts maven/.meta/terms.md to HTML.'
+
+	def inputFile = file('maven/.meta/terms.md')
+	def outputFile = file('maven/.meta/terms.html')
+
+	inputs.file(inputFile)
+	outputs.file(outputFile)
+
+	doLast {
+		def parser = Parser.builder().build()
+		def renderer = HtmlRenderer.builder().build()
+
+		def markdown = inputFile.getText('UTF-8')
+		def document = parser.parse(markdown)
+		def html = renderer.render(document)
+
+		outputFile.parentFile.mkdirs()
+		outputFile.setText(html, 'UTF-8')
+	}
 }

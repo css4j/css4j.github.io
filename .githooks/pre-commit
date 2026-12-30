@@ -1,0 +1,10 @@
+#!/bin/sh
+
+if git diff --cached --name-only -- maven/.meta/terms.md |
+   grep -q '^maven/.meta/terms\.md$'; then
+
+    echo "Generating terms.html..."
+    ./gradlew mdToHtml || exit 1
+
+    git add maven/.meta/terms.html
+fi
